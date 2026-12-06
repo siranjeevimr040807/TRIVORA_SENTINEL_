@@ -1,8 +1,36 @@
 
+# Python
 __pycache__/
-*.pyc
-.venv/
+*.py[cod]
+*.pyo
+
+# Virtual environments
 venv/
+.venv/
+env/
+
+# Environment variables and secrets
 .env
-.streamlit/secrets.toml
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Database files (if local development data)
+*.db
+*.sqlite3
+
+# Python testing
+.pytest_cache/
+.coverage
+htmlcov/
